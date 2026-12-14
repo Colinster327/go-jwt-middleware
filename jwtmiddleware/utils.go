@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"time"
 
-	"github.com/golang-jwt/jwt"
+	"github.com/golang-jwt/jwt/v4"
 )
 
 // getStructType retrieves the reflect.Type of the BaseUserModel.
